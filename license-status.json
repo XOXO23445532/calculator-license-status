@@ -1,13 +1,14 @@
 {
   "payload": {
     "version": 1,
-    "generatedAt": "2026-12-15T14:54:04.179Z",
+    "generatedAt": "2026-12-24T12:22:48.809Z",
     "disabledCards": [
       "20ee7f63a967f73a7e8330cf5ea7b747ff15a926fcf7756fa4c43ea2b5c20c21",
       "4ad17dc20c612659432402935135d81bebe4db8a5e129db167b96c1f45576c35",
       "5b43894220b85d093a6ed1b67ceb42c79f912ac45ea7a502562a423a7eb34be3",
-      "75b284c0fa7d83f402000a636b93e7a2d2eebfa11519e922e17943cfadb00336"
+      "75b284c0fa7d83f402000a636b93e7a2d2eebfa11519e922e17943cfadb00336",
+      "7fced3c01a02126a0c6177e4a14a81e7cc9c4943c82e3aeceba6a74a1762feca"
     ]
   },
-  "signature": "XE1DUheCwmZPWld9redOSKCNyvDuxDTgGOfGTYUsXVXS9jqvORrd40mvjWFEG7PP-_IkKCjfpcx-hD8UqjzFBA"
+  "signature": "TJmO6jVV6T6VxmzPk5XzwCef1Cr9ElnDR-a2SR0mXcvDRGp34Cj9a9qLdRwmdBbw1yJ2NO_8PRkmFhG2MdTVAA"
 }
